@@ -1,10 +1,3 @@
-roslaunch ur5_with_asus_bringup ur5_with_asus_bringup.launch
-
-roslaunch ur5_with_asus_bringup demo_accumulate_point_clouds.launch
-
-
-
-
 # UR5 with Asus Calibration
 
 Packages to calibrate and use an universal robot UR5 with an Asus Xtion camera
@@ -36,8 +29,17 @@ Packages to calibrate and use an universal robot UR5 with an Asus Xtion camera
 
 This will save the current octomap being published in topic /octomap_full to a octomap file called model.ot in world_model_consistency_check/octomaps
 
+1 - Run the launch file roslaunch ur5_with_asus_bringup save_octomap_as_model.launch
+
+
+# 
+
+This will launch a file to octomap msg to load the model.ot as a ROS message and start up the compate octrees node
+
 1 - Run the launch file 
-    roslaunch ur5_with_asus_bringup save_octomap_as_model.launch
+    
+	roslaunch ur5_with_asus_bringup model_check.launch
+
 
 
 
